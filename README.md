@@ -9,7 +9,7 @@
   <p>
     [![Status](https://img.shields.io/badge/Status-Active%20v1.0.0-10b981?style=for-the-badge)](https://mecrafts.vercel.app/medrop/)
     <a href="https://mecrafts.vercel.app/medrop/"><img src="https://img.shields.io/badge/Web%20Studio-Open%20App-6366f1?style=for-the-badge&logo=vercel&logoColor=white" alt="Web Studio" /></a>
-    <a href="https://github.com/methastrategy/meCraft"><img src="https://img.shields.io/badge/Monorepo-methastrategy%2FmeCraft-0f172a?style=for-the-badge&logo=github" alt="Monorepo" /></a>
+    <a href="https://github.com/methastrategy/meCraft"><img src="https://img.shields.io/badge/Portal-methastrategy%2FmeCraft-0f172a?style=for-the-badge&logo=github" alt="Portal" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-eab308?style=for-the-badge" alt="MIT License" /></a>
   </p>
 </div>
@@ -20,9 +20,9 @@
 
 ## 📌 Overview
 
-Hold Ctrl and drag any file in Windows Explorer: instant radial donut menu converts images, PDFs, vectors & documents locally in RAM, or transfers to meCraft studios.
+Hold Ctrl and drag any file in Windows Explorer: instant radial donut menu converts images, PDFs, vectors & documents locally in RAM, or transfers to meApp studios.
 
-เพียงลากไฟล์ใน Windows Explorer พร้อมกด Ctrl: เมนูวงแหวนรอบเมาส์จะแปลงไฟล์ภาพ, PDF, เวกเตอร์, เอกสารใน RAM ทันที หรือส่งต่อเข้าสู่สตูดิโอ meCraft
+เพียงลากไฟล์ใน Windows Explorer พร้อมกด Ctrl: เมนูวงแหวนรอบเมาส์จะแปลงไฟล์ภาพ, PDF, เวกเตอร์, เอกสารใน RAM ทันที หรือส่งต่อเข้าสู่สตูดิโอ meApp
 
 ### ✨ Capabilities
 
@@ -36,24 +36,24 @@ Hold Ctrl and drag any file in Windows Explorer: instant radial donut menu conve
 
 - **Supported Formats:** `PDF` · `PNG` · `JPG` · `WEBP` · `SVG` · `MD` · `DOCX`
 - **Privacy Standard:** 100% In-Device RAM Execution — zero cloud uploads, zero telemetry.
-- **Repository Mirror:** [`methastrategy/meDrop`](https://github.com/methastrategy/meDrop) (synced from [`methastrategy/meCraft`](https://github.com/methastrategy/meCraft/tree/main/apps/medrop))
+- **Source repository:** [meDrop](https://github.com/methastrategy/meDrop).
 
 ---
 
 ## 🛠️ Build & Development
 
-This studio shares workspace packages (`@mecraft/core-bridge`, `@mecraft/ui-tokens`, `@mecraft/studio-shell`) from the main **meCraft** monorepo. To install dependencies and run locally, clone the monorepo:
+This repository includes the shared workspace packages. Install dependencies from the repository root:
 
 ```bash
-git clone https://github.com/methastrategy/meCraft.git
-cd meCraft
+git clone https://github.com/methastrategy/meDrop.git
+cd meDrop
 npm install
 
 # Run Web Dev Server
-npm run dev --workspace=@mecraft/medrop
+npm run dev
 
 # Typecheck
-npm run typecheck --workspace=@mecraft/medrop
+npm run typecheck
 ```
 
 ---

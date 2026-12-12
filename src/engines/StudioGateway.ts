@@ -1,7 +1,7 @@
 /**
  * @file StudioGateway.ts
  * Cross-App IPC Dispatcher for meDrop
- * Transfers dropped files seamlessly into meCraft Creative Studios
+ * Transfers dropped files seamlessly into meApp Creative Studios
  */
 
 import { clipBus, createLauncherBridge } from '@mecraft/core-bridge';
