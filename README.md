@@ -7,22 +7,22 @@
   <p><strong>Zero-Window Radial Drag & Drop File Converter HUD</strong></p>
   <p>วงแหวนแปลงไฟล์เรเดียลรอบเคอร์เซอร์เมาส์ ลากวางแปลงทันทีใน RAM</p>
   <p>
-    [![Status](https://img.shields.io/badge/Status-Active%20v1.0.0-10b981?style=for-the-badge)](https://mecrafts.vercel.app/medrop/)
-    <a href="https://mecrafts.vercel.app/medrop/"><img src="https://img.shields.io/badge/Web%20Studio-Open%20App-6366f1?style=for-the-badge&logo=vercel&logoColor=white" alt="Web Studio" /></a>
-    <a href="https://github.com/methastrategy/meApp"><img src="https://img.shields.io/badge/Portal-methastrategy%2FmeCraft-0f172a?style=for-the-badge&logo=github" alt="Portal" /></a>
+    [![Status](https://img.shields.io/badge/Status-Active%20v1.0.0-10b981?style=for-the-badge)](https://meapps.vercel.app/medrop/)
+    <a href="https://meapps.vercel.app/medrop/"><img src="https://img.shields.io/badge/Web%20Studio-Open%20App-6366f1?style=for-the-badge&logo=vercel&logoColor=white" alt="Web Studio" /></a>
+    <a href="https://github.com/methastrategy/meApps"><img src="https://img.shields.io/badge/Portal-methastrategy%2FmeCraft-0f172a?style=for-the-badge&logo=github" alt="Portal" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-eab308?style=for-the-badge" alt="MIT License" /></a>
   </p>
 </div>
 
-> **Active Web Studio:** Available directly on Web ([https://mecrafts.vercel.app/medrop/](https://mecrafts.vercel.app/medrop/)) with 100% client-side in-device execution.
+> **Active Web Studio:** Available directly on Web ([https://meapps.vercel.app/medrop/](https://meapps.vercel.app/medrop/)) with 100% client-side in-device execution.
 
 ---
 
 ## 📌 Overview
 
-Hold Ctrl and drag any file in Windows Explorer: instant radial donut menu converts images, PDFs, vectors & documents locally in RAM, or transfers to meApp studios.
+Hold Ctrl and drag any file in Windows Explorer: instant radial donut menu converts images, PDFs, vectors & documents locally in RAM, or transfers to meApps studios.
 
-เพียงลากไฟล์ใน Windows Explorer พร้อมกด Ctrl: เมนูวงแหวนรอบเมาส์จะแปลงไฟล์ภาพ, PDF, เวกเตอร์, เอกสารใน RAM ทันที หรือส่งต่อเข้าสู่สตูดิโอ meApp
+เพียงลากไฟล์ใน Windows Explorer พร้อมกด Ctrl: เมนูวงแหวนรอบเมาส์จะแปลงไฟล์ภาพ, PDF, เวกเตอร์, เอกสารใน RAM ทันที หรือส่งต่อเข้าสู่สตูดิโอ meApps
 
 ### ✨ Capabilities
 
